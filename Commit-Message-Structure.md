@@ -14,7 +14,7 @@ For example: use change; not changed or changes.
 1. Should start with a capital letter
 
 
-**The type can be one of these:**
+**Type** can be one of these:
 1. feat: a new feature
 1. fix: a bug fix
 1. docs: changes to documentation
@@ -22,8 +22,13 @@ For example: use change; not changed or changes.
 1. refactor: refactoring production code, formatting, missing semi colons etc.,
 
 **Examples:**
+
 feat: Create django app users
+
 fix: Error on wrong user id to api/users/
+
 docs: Update screenshots in the documentation
-test: Add tests/api/get_users 
-refactor: Simplify utils/send_email
+
+test: Add tests/api/get_users.py
+
+refactor: Simplify utils/send_email.py
