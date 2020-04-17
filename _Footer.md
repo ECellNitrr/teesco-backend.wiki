@@ -1,0 +1,1 @@
+NITRR Open Source is an initiative by Entrepreneurship Cell of National Institute of Technology, Raipur.
