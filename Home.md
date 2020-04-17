@@ -1,6 +1,6 @@
 # Welcome to the teesco-backend wiki!
 
-**First time contibutors please checkout our Commit Guide and Contribution Guide.** 
+> First time contibutors please checkout our **Commit Guide** and **Contribution Guide**.
 
 1. Non-Technical docs:
     1. Purpose
