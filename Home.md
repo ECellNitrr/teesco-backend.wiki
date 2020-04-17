@@ -10,4 +10,4 @@
     1. Django apps
     1. User login workflow
     1. Contribution Guide
-    1. Commit Guide
+    1. [Commit Guide](https://github.com/ECellNitrr/teesco-backend/wiki/Commit-Message-Structure)
